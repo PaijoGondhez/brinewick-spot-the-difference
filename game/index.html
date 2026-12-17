@@ -1,0 +1,59 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>BRINEWICK — Seven Gates Before the Moonmarket · 2,880 scenes · 20,160 differences</title>
+<link rel="stylesheet" href="src/style.css">
+</head>
+<body>
+<header id="ribbon">
+  <div class="brand"><h1>BRINEWICK</h1><span>Seven Gates Before the Moonmarket</span></div>
+  <div class="goal">GOAL · Open the Seventh Tidegate before the Moonmarket</div>
+  <div class="meters">
+    <span>✒ Salt Ink <b id="mInk">0</b></span>
+    <span>⛵ Ferry Steps <b id="mFerry">0</b></span>
+    <span>📌 Evidence <b id="mEv">0</b></span>
+    <span class="forecast" id="mForecast">FORECAST · Calm ×1</span>
+  </div>
+</header>
+<main>
+  <aside id="logbook">
+    <h2>Tidegate Logbook</h2>
+    <div id="gates"></div>
+    <div id="chapterBox"></div>
+    <div id="bossBox"></div>
+    <div id="volumeBox"></div>
+  </aside>
+  <section id="stage">
+    <div id="sceneHead"></div>
+    <div id="panels">
+      <figure><figcaption>☀ MORNING TIDE</figcaption><div class="panel morning" id="panelA"></div></figure>
+      <figure><figcaption>☾ NIGHT TIDE</figcaption><div class="panel night" id="panelB"></div></figure>
+    </div>
+    <div id="targetStrip"></div>
+    <div id="controls">
+      <button id="btnHint">Tide Glass · Hint (H)</button>
+      <button id="btnForecast">Forecast (F)</button>
+      <button id="btnMend">MEND landmark · 6 ink</button>
+      <button id="btnFerry">FERRY district · 1 step</button>
+      <button id="btnNext">Next scene (N) →</button>
+    </div>
+    <div id="message" role="status"></div>
+  </section>
+  <aside id="journal">
+    <h2>Surveyor's Journal</h2>
+    <div id="remainBox"></div>
+    <h3>CHART · difference patterns</h3>
+    <div id="chartGrid"></div>
+    <h3>Evidence pinned</h3>
+    <ul id="evidenceList"></ul>
+    <h3>Latest medals</h3>
+    <ul id="medalList"></ul>
+    <div id="questBox"></div>
+  </aside>
+</main>
+<script src="src/data.js"></script>
+<script src="src/game.js"></script>
+</body>
+</html>
