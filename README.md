@@ -1,5 +1,9 @@
 # BRINEWICK — Seven Gates Before the Moonmarket
 
+[![make.fun](https://make.fun/badge/best-spot-the-difference-game-20261216-0400.svg)](https://make.fun)
+[![rank](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/PaijoGondhez/brinewick-spot-the-difference/rank.svg)](https://make.fun)
+[![reward](https://make.fun/badge/best-spot-the-difference-game-20261216-0400/PaijoGondhez/brinewick-spot-the-difference/reward.svg)](https://make.fun)
+
 A spot-the-difference campaign in the floating city of Brinewick.
 You are a tide-surveyor: compare the **Morning Tide** panel with the
 **Night Tide** panel, click the 7 differences, and open all Seven
