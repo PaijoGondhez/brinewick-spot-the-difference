@@ -168,3 +168,5 @@ function refusalReport(dir: string, root: 'game' | 'app', caps: DossierCaps, err
     `(buildDossier stopped at the first it met: ${err.message})`,
   ].join('\n');
 }
+
+// Screenshots in screenshots/ are real renders: game/index.html?shot=1..4 at 1280x480.
